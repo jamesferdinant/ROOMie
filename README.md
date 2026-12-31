@@ -7,7 +7,7 @@ ROOMie combines an Android lighting controller, ESP32 firmware and a Windows des
 ## Project components
 
 - **Android:** Kotlin and Jetpack Compose, lighting presets, room layout editor, and Bluetooth / TCP transport (`app/`).
-- **ESP32:** final pre-Blood firmware **v5.2.0** (`firmware_final/firmware_final.ino`). Earlier firmware sketches are retained for reference.
+- **ESP32:** firmware **v5.2.0** (`firmware_final/firmware_final.ino`). Earlier firmware sketches are retained for reference.
 - **Windows:** Python screen color sampling, strip mapping and local UDP lighting streaming (`pc/`).
 - **Tools:** command-line controller and mock light for development (`tools/` and `pc/`).
 
@@ -19,7 +19,7 @@ Desktop screen-sync is started and stopped by the user. It captures screen color
 
 ## Release status
 
-This is a public portfolio source snapshot of the pre-Blood ROOMie project. Blood, device-specific Bluetooth address, generated firmware binaries, local configuration, and artwork not cleared for release are not included. Some original app raster artwork is omitted; this snapshot is not a verified installable build. No hardware tests or production release certification are claimed. Existing third-party rights and notices remain applicable. No new license is granted by making this source visible.
+This is a public portfolio source snapshot of ROOMie. Device-specific Bluetooth address, generated firmware binaries, local configuration, and artwork not cleared for release are not included. Some original app raster artwork is omitted; this snapshot is not a verified installable build. No hardware tests or production release certification are claimed. Existing third-party rights and notices remain applicable. No new license is granted by making this source visible.
 
 ## Contributions
 

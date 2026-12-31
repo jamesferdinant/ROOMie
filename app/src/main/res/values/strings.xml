@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ROOMie</string>
+    <string name="widget_bed">Bed</string>
+    <string name="widget_desk">Desk</string>
+    <string name="widget_all_off">All off</string>
+    <string name="widget_description">Bed, desk and everything off, one tap each</string>
+    <string name="widget_no_light">ROOMie: the light did not answer</string>
+</resources>

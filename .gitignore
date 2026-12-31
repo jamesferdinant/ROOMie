@@ -1,0 +1,81 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# --- build output ---
+build/
+dist/
+out/
+bin/
+obj/
+*.apk
+*.aab
+*.idsig
+*.exe
+*.msi
+*.zip
+
+# --- dependencies / caches ---
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.gradle/
+.kotlin/
+.idea/
+.vscode/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# --- local machine / secrets ---
+local.properties
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.key
+credentials*.json
+service_account*.json
+token*.json
+
+# --- data, logs, backups ---
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.log
+backups/
+*_backup*/
+*.bak
+
+# --- tool folders ---
+.claude/
+.swarm/
+.claude-flow/
+.ruflo/
+graphify-out/
+memory.db
+
+# --- OS ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- project data ---
+backup/
+.viewer-profile/

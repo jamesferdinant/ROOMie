@@ -1,0 +1,4 @@
+numpy>=1.26
+dxcam[winrt]>=0.3.0   # DXGI desktop duplication + Windows.Graphics.Capture fallback
+mss>=9.0              # last-resort capture fallback
+pillow>=10.0          # only for the --screenshot test aid
